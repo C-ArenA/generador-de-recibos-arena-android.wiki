@@ -1,0 +1,2 @@
+Welcome to the generador-de-recibos-arena-android wiki!
+Here I will write everything I need to remember about my app and everything I think it's important to understand (If I have enough time, of course)
